@@ -74,4 +74,4 @@ print(max(row[speed] for row in trace["rows"]))
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Packet layouts are from EA's published telemetry document. Not connected with, or approved by, Electronic Arts, Codemasters or Formula 1.
+MIT, see [LICENSE](LICENSE). Packet layouts are from EA's published telemetry document.
