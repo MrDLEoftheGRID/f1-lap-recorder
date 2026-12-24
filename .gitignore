@@ -1,0 +1,5 @@
+laps.db*
+recorder.cfg
+*.log
+*.csv
+__pycache__/
